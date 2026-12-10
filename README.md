@@ -1,8 +1,8 @@
 # All-In-One macOS Update Script 🍎🖥️
 
-[![Dependabot Updates](https://github.com/andmpel/MacOS-All-In-One-Update-Script/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/andmpel/MacOS-All-In-One-Update-Script/actions/workflows/dependabot/dependabot-updates)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/andmpel/MacOS-All-In-One-Update-Script/master.svg)](https://results.pre-commit.ci/latest/github/andmpel/MacOS-All-In-One-Update-Script/master)
-[![Test](https://github.com/andmpel/MacOS-All-In-One-Update-Script/actions/workflows/test.yaml/badge.svg)](https://github.com/andmpel/MacOS-All-In-One-Update-Script/actions/workflows/test.yaml)
+[![Dependabot Updates](https://github.com/andmpel/macos-all-in-one-update-script/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/andmpel/macos-all-in-one-update-script/actions/workflows/dependabot/dependabot-updates)
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/andmpel/macos-all-in-one-update-script/master.svg)](https://results.pre-commit.ci/latest/github/andmpel/macos-all-in-one-update-script/master)
+[![Test](https://github.com/andmpel/macos-all-in-one-update-script/actions/workflows/test.yaml/badge.svg)](https://github.com/andmpel/macos-all-in-one-update-script/actions/workflows/test.yaml)
 
 > Inspired by the article
 [Keeping MacOS Clean](https://waxzce.medium.com/keeping-macos-clean-this-is-my-osx-brew-update-cli-command-6c8f12dc1731).
@@ -16,7 +16,7 @@ This Zsh script simplifies the process of updating all your macOS software direc
 To Download & Execute, Run the following command in your terminal:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/andmpel/MacOS-All-In-One-Update-Script/HEAD/install.sh | zsh
+curl -fsSL https://raw.githubusercontent.com/andmpel/macos-all-in-one-update-script/HEAD/install.sh | zsh
 ```
 
 Then Run `update` from the terminal and it will run the script
@@ -27,7 +27,7 @@ For easy access, save the `update-all.sh` script to your Mac user's home folder,
 
 ```sh
 UPDATE_SCRIPT="${HOME}/update"
-curl -fsSLo "${UPDATE_SCRIPT}" https://raw.githubusercontent.com/andmpel/MacOS-All-In-One-Update-Script/HEAD/update-all.sh
+curl -fsSLo "${UPDATE_SCRIPT}" https://raw.githubusercontent.com/andmpel/macos-all-in-one-update-script/HEAD/update-all.sh
 chmod +x "${UPDATE_SCRIPT}"
 ```
 
